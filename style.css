@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    background:url(motion_photo_5619757417236584252.jpg) no-repeat center center/cover;
+ 
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    position: absolute;
+    background: transparent;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+    z-index: 999;
+    
+}
+.mo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0 2rem;
+    max-width: 1600px;
+}
+
+.logo img{
+    position:relative ;
+    top: 2px;
+    max-width: 126px;
+    border-radius: 50px 5px 50px  5px;
+    cursor: pointer;
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    
+}
+.icon a{
+    background-color: rgb(185, 185, 185);
+    color:black;
+    text-decoration: none;
+    padding: 27px;
+    border-radius: 40px 3px 40px 3px;
+    font-size: 1.2rem;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.bodyy{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: relative;
+    top: 150px;
+    background: transparent;
+   
+    
+   
+}
+.card{
+    margin-bottom: 40px;
+    padding: 20px 15px 60px 15px;
+     box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    backdrop-filter: blur(8px);
+    z-index: 999;
+    border-radius: 40px;
+   
+}
+.card img{
+    border-radius: 40px;
+}
+
+.card h2{
+    margin: 23px;
+    color: bisque;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+button{
+     margin-left: 250px;
+     margin-top: 20px;
+     padding: 10px;
+     padding-left :55px;
+    padding-right:55px;
+    border-radius:40px ;
+    background-color:unset;
+    color: aliceblue;
+    transition: all 1s ease-in-out;
+
+}
+button:hover{
+    background-color: rgb(48, 209, 56);
+    color: black;
+    scale: 2;
+    width: 80px;
+} 

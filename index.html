@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web focus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav">
+        <div class="mo">
+            <div class="logo">
+                <img src="WhatsApp Image 2025-11-30 at 00.26.02_90e4f99c.jpg" alt="">
+            </div>
+                <div class="icon">
+                    <a href="">hoodies</a>
+                    <a href="">sweatpants</a>
+            </div>
+        </div>
+    </div>
+
+    
+        <div class="bodyy">
+
+            <div class="card">
+                <img src="WhatsApp Image 2026-01-06 at 1.31.21 PM (2).jpeg" alt="focus black hoodie">
+                <h2>focus black hoodie </h2>
+                <button ><h3>شراء</h3></button>
+            </div>
+
+            <div class="card">
+                <img src="WhatsApp Image 2026-01-06 at 1.31.21 PM.jpeg" alt="focus gray hoodie ">
+                <h2>focus gray hoodie </h2>
+                <button ><h3>شراء</h3></button>
+
+                <br>
+                <br>
+            </div>
+        </div>
+        
+        <br>
+         <br>
+                <br>
+                <br>
+                <br>
+                <br>
+                <br><br>
+                <br>
+
+
+  <h2 style="margin-left: 50%; ">طلب شراء</h2>
+
+  <input type="text" id="name" placeholder="الاسم"><br><br>
+  <input type="text" id="product" placeholder="اسم المنتج"><br><br>
+  <input type="number" id="quantity" placeholder="الكمية"><br><br>
+
+  <button onclick="sendWhatsApp()">شراء</button>
+
+  <script>
+    function sendWhatsApp() {
+      var name = document.getElementById("name").value;
+      var product = document.getElementById("product").value;
+      var quantity = document.getElementById("quantity").value;
+
+      if (name === "" || product === "" || quantity === "") {
+        alert("من فضلك املأ كل البيانات");
+        return;
+      }
+
+      var phoneNumber = "01022093560"; // ← حط رقمك هنا بدون +
+
+      var message =
+        "طلب شراء جديد:0" +
+        "الاسم: " + name + "%0A" +
+        "المنتج: " + product + "%0A" +
+        "الكمية: " + quantity;
+
+      var url = "https://wa.me/" + phoneNumber + "?text=" + message;
+
+      window.open(url, "_blank");
+    }
+  </script>
+
+</body>
+</html>
